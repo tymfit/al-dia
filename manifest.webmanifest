@@ -1,0 +1,16 @@
+{
+  "name": "Al día",
+  "short_name": "Al día",
+  "description": "Fuerza en casa, menú de dos semanas, compra y pasos.",
+  "lang": "es",
+  "start_url": "./#hoy",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFCF2",
+  "theme_color": "#FFFCF2",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
